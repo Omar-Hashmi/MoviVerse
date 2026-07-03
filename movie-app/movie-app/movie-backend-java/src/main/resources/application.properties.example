@@ -1,0 +1,27 @@
+# =========================
+# Server Configuration
+# =========================
+server.port=8080
+
+# =========================
+# MongoDB Configuration
+# =========================
+# Replace 'your_database_name' with your local MongoDB database name
+spring.data.mongodb.uri=mongodb://localhost:27017/your_database_name
+
+# =========================
+# JWT Configuration
+# =========================
+# Provide a unique 256-bit token string here for local development verification
+jwt.secret=YOUR_SECRET_DEVELOPMENT_KEY_THAT_IS_LONG_ENOUGH_123
+jwt.expiration=86400000
+
+# =========================
+# TMDB API Configuration
+# =========================
+# Paste your personal TMDB API key here from your TMDB developer dashboard
+tmdb.api.key=YOUR_TMDB_API_KEY_HERE
+tmdb.api.url=https://api.themoviedb.org/3
+
+# Fixes circular dependency chains during Spring context initialization
+spring.main.allow-circular-references=true

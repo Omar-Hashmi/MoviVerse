@@ -1,0 +1,46 @@
+# =========================================================================
+# 1. Maven Build Output
+# =========================================================================
+target/
+*.jar
+*.war
+*.ear
+*.class
+
+# =========================================================================
+# 2. Sensitive Configuration Secrets (UPDATED)
+# =========================================================================
+# The double asterisk ensures application.properties is blocked anywhere in the project,
+# while allowing your application.properties.example file to be uploaded safely.
+**/application.properties
+
+# =========================================================================
+# 3. IDE & Project Files (EXPANDED)
+# =========================================================================
+# IntelliJ IDEA
+.idea/
+movieapp.iml
+*.ipr
+*.iws
+
+# Visual Studio Code
+.vscode/
+
+# Eclipse
+.metadata/
+.classpath
+.project
+.settings/
+
+# =========================================================================
+# 4. OS Garbage & Log Files
+# =========================================================================
+*.log
+.DS_Store
+Thumbs.db
+log/
+logs/
+
+# Java VM crash logs
+hs_err_pid*
+replay_pid*
